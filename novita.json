@@ -1,8 +1,8 @@
 {
-  "versione": "0.1.28",
+  "versione": "0.1.29",
   "punti": [
+    "Esci da un livello e rientra: ritrovi le parole già trovate",
     "Nuova grafica con icone e riquadri più chiari",
-    "I giorni di fila dentro la fiamma, con la tua settimana",
     "Dizionario più ricco: valgono anche le parole rare"
   ]
 }
