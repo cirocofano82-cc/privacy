@@ -1,8 +1,8 @@
 {
-  "versione": "0.1.29",
+  "versione": "0.1.30",
   "punti": [
-    "Esci da un livello e rientra: ritrovi le parole già trovate",
-    "Nuova grafica con icone e riquadri più chiari",
-    "Dizionario più ricco: valgono anche le parole rare"
+    "Nel livello trovi in alto monete, aiuti e negozio",
+    "Nuove medaglie e nuove anteprime nel negozio",
+    "Grafica più chiara e leggibile"
   ]
 }
